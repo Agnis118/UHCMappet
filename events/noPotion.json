@@ -1,0 +1,182 @@
+{
+    "Main": "a8134c5f-fc4e-4f22-87e0-ff1f09cd740e",
+    "Nodes": [
+        {
+            "Type": "cancel",
+            "X": 38,
+            "Title": "",
+            "Y": 92,
+            "Id": "45d23757-7187-4c13-a763-e7f29d0408fe"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:potion",
+                                "Count": 1b,
+                                "tag": {
+                                    "Potion": "minecraft:water"
+                                },
+                                "Damage": 0s
+                            }
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 1b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:potion",
+                                "Count": 1b,
+                                "tag": {
+                                    "Potion": "minecraft:fire_resistance"
+                                },
+                                "Damage": 0s
+                            }
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 1b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:potion",
+                                "Count": 1b,
+                                "tag": {
+                                    "Potion": "minecraft:long_fire_resistance"
+                                },
+                                "Damage": 0s
+                            }
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 1b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:potion",
+                                "Count": 1b,
+                                "tag": {
+                                    "Potion": "minecraft:strength"
+                                },
+                                "Damage": 0s
+                            }
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 1b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:potion",
+                                "Count": 1b,
+                                "tag": {
+                                    "Potion": "minecraft:long_strength"
+                                },
+                                "Damage": 0s
+                            }
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 1b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:potion",
+                                "Count": 1b,
+                                "tag": {
+                                    "Potion": "minecraft:strong_strength"
+                                },
+                                "Damage": 0s
+                            }
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 1b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:potion",
+                                "Count": 1b,
+                                "tag": {
+                                    "Potion": "minecraft:swiftness"
+                                },
+                                "Damage": 0s
+                            }
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 1b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:potion",
+                                "Count": 1b,
+                                "tag": {
+                                    "Potion": "minecraft:long_swiftness"
+                                },
+                                "Damage": 0s
+                            }
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 1b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:potion",
+                                "Count": 1b,
+                                "tag": {
+                                    "Potion": "minecraft:strong_swiftness"
+                                },
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 32,
+            "Title": "",
+            "Y": -106,
+            "Relations": [
+                "45d23757-7187-4c13-a763-e7f29d0408fe"
+            ],
+            "Id": "a8134c5f-fc4e-4f22-87e0-ff1f09cd740e"
+        }
+    ]
+}

@@ -1,0 +1,66 @@
+{
+    "Main": "790c5e82-8933-4bb5-a1d7-a00bbb300060",
+    "Nodes": [
+        {
+            "Type": "command",
+            "Command": "/mp event stop episode",
+            "X": 192,
+            "Title": "",
+            "Y": 104,
+            "Relations": [
+                "5e7d38d6-068c-4976-a548-10843008165f"
+            ],
+            "Id": "284af2cd-4c38-4efe-86d8-43c40c5327cf"
+        },
+        {
+            "Type": "command",
+            "Command": "/mp event stop timer",
+            "X": -44,
+            "Title": "",
+            "Y": -84,
+            "Relations": [
+                "1a6fd290-2af7-4ab6-9f58-a928c41a244e",
+                "284af2cd-4c38-4efe-86d8-43c40c5327cf"
+            ],
+            "Id": "790c5e82-8933-4bb5-a1d7-a00bbb300060"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "reset"
+                    },
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "start",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -46,
+            "CustomData": "",
+            "Title": "",
+            "Y": 96,
+            "Id": "1a6fd290-2af7-4ab6-9f58-a928c41a244e"
+        },
+        {
+            "Type": "command",
+            "Command": "/mp event stop degatBus",
+            "X": 180,
+            "Title": "",
+            "Y": 280,
+            "Id": "5e7d38d6-068c-4976-a548-10843008165f"
+        }
+    ]
+}

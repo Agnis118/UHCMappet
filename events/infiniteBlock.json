@@ -1,0 +1,80 @@
+{
+    "Main": "73b07288-7c03-437d-8661-3e825a417531",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.getSubject().getStates().setString('lastPlacedBlock', c.getValue('block'))"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 0,
+            "CustomData": "",
+            "Title": "",
+            "Y": -286,
+            "Relations": [
+                "ec51bc9d-8399-47d5-a986-b8a6f890f82e"
+            ],
+            "Id": "73b07288-7c03-437d-8661-3e825a417531"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "giveInfiniteItem.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 0,
+            "CustomData": "",
+            "Title": "",
+            "Y": 68,
+            "Id": "65a5577c-cb72-441b-9710-24595ea52f01"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "minecraft:purpur_block",
+                            "Value": 0.0d,
+                            "Id": "lastPlacedBlock",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 6,
+            "Title": "",
+            "Y": -118,
+            "Relations": [
+                "65a5577c-cb72-441b-9710-24595ea52f01"
+            ],
+            "Id": "ec51bc9d-8399-47d5-a986-b8a6f890f82e"
+        }
+    ]
+}

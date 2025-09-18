@@ -1,0 +1,132 @@
+{
+    "Main": "3e8e673e-9bb6-43c8-aaaa-0d9e7ed52061",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "atkLately",
+                        "Mode": 0,
+                        "Value": -1.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 254,
+            "CustomData": "",
+            "Title": "",
+            "Y": 434,
+            "Id": "9f7aaa5a-cb64-40d7-af68-ffa2007c7474"
+        },
+        {
+            "Type": "timer",
+            "Timer": 200,
+            "X": 2,
+            "Title": "",
+            "Y": 96,
+            "Relations": [
+                "d430c009-ddc2-4ccc-8983-aca6a69c4893"
+            ],
+            "Id": "d801e3d5-6356-40d3-9df8-d32dbfedd4af"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "atkPlayer",
+                        "Mode": 1,
+                        "Value": "",
+                        "Frequency": 1
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "atkLately",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 4,
+            "CustomData": "",
+            "Title": "",
+            "Y": 434,
+            "Id": "1ffac91c-cf15-4c83-bc03-b6ea3437b852"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 1,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "atkLately",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 4,
+            "Title": "",
+            "Y": 262,
+            "Relations": [
+                "1ffac91c-cf15-4c83-bc03-b6ea3437b852",
+                "9f7aaa5a-cb64-40d7-af68-ffa2007c7474"
+            ],
+            "Id": "d430c009-ddc2-4ccc-8983-aca6a69c4893",
+            "Binary": 1b
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "atkLately",
+                        "Mode": 0,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 2,
+            "CustomData": "",
+            "Title": "",
+            "Y": -98,
+            "Relations": [
+                "d801e3d5-6356-40d3-9df8-d32dbfedd4af"
+            ],
+            "Id": "3e8e673e-9bb6-43c8-aaaa-0d9e7ed52061"
+        }
+    ]
+}

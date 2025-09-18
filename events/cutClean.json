@@ -1,0 +1,413 @@
+{
+    "Main": "01ef95d9-c8ac-4e30-9981-1910902c919f",
+    "Nodes": [
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "minecraft:gold_ore",
+                            "Value": 0.0d,
+                            "Id": "lastMinedBlock",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -280,
+            "Title": "gold",
+            "Y": 114,
+            "Relations": [
+                "2d46309e-8dc3-4bba-84b6-ee7edff53a8a",
+                "2114c538-9bf5-463d-a9d8-bbdd7b4b92c5",
+                "18c14e23-2a20-46ae-9133-652d7c2fb620"
+            ],
+            "Id": "2ab64a55-a1c5-4b03-a857-63ffa8063a0f"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "dropItemCutclean.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "{item:\"minecraft:iron_ingot\"}",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 526,
+            "CustomData": "",
+            "Title": "",
+            "Y": 296,
+            "Id": "c240fc70-e0ed-4e46-ada5-4f169ba3272e"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "dropItemCutclean.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "{item:\"minecraft:flint\"}",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 1004,
+            "CustomData": "",
+            "Title": "",
+            "Y": 278,
+            "Id": "543e6b8a-7824-4fce-8672-815700182364"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "cutClean",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 289,
+            "Title": "",
+            "Y": -307,
+            "Relations": [
+                "464fd8c1-04b5-4aa2-b927-41dfdddb8e55"
+            ],
+            "Id": "01ef95d9-c8ac-4e30-9981-1910902c919f"
+        },
+        {
+            "Type": "cancel",
+            "X": 126,
+            "Title": "",
+            "Y": 300,
+            "Id": "5082c17a-b094-428a-9ca2-1d7b63f100c7"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "minecraft:gravel",
+                            "Value": 0.0d,
+                            "Id": "lastMinedBlock",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 854,
+            "Title": "gravel",
+            "Y": 72,
+            "Relations": [
+                "e3ec9aa3-bce5-4e31-879e-408b84277d54",
+                "543e6b8a-7824-4fce-8672-815700182364"
+            ],
+            "Id": "6c7addd1-536d-4ee7-914f-9bbf6a142ece"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "dropItemCutclean.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "{item:\"aether_legacy:enchanted_gravitite\"}",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "aether_legacy:gravitite_ore",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -1064,
+            "CustomData": "",
+            "Title": "",
+            "Y": 335,
+            "Id": "c9e90d44-9857-4e9d-944d-f5193c4442dc"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.getSubject().getStates().setString('lastMinedBlock', c.getValue('block'))
+//c.getSubject().send(c.getValue('block'))"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 290,
+            "CustomData": "",
+            "Title": "",
+            "Y": -136,
+            "Relations": [
+                "922a8bf3-e986-4853-b917-40e55ff0fb7d",
+                "2ab64a55-a1c5-4b03-a857-63ffa8063a0f",
+                "6c7addd1-536d-4ee7-914f-9bbf6a142ece",
+                "a9f720d1-6a2c-47cc-bc1f-17a11e388994",
+                "502f7554-42dd-494e-9bb4-8db2c3b43c24"
+            ],
+            "Id": "464fd8c1-04b5-4aa2-b927-41dfdddb8e55"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "dropItemCutclean.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "{item:\"minecraft:gold_ingot\"}",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -88,
+            "CustomData": "",
+            "Title": "",
+            "Y": 280,
+            "Id": "2114c538-9bf5-463d-a9d8-bbdd7b4b92c5"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "minecraft:iron_ore",
+                            "Value": 0.0d,
+                            "Id": "lastMinedBlock",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 264,
+            "Title": "iron",
+            "Y": 78,
+            "Relations": [
+                "5082c17a-b094-428a-9ca2-1d7b63f100c7",
+                "c240fc70-e0ed-4e46-ada5-4f169ba3272e",
+                "fa6226b2-3b92-46fa-a0b8-2bf18c45cb82"
+            ],
+            "Id": "922a8bf3-e986-4853-b917-40e55ff0fb7d"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "aether_legacy:zanite_ore",
+                            "Value": 0.0d,
+                            "Id": "lastMinedBlock",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -609,
+            "Title": "Zanite",
+            "Y": 117,
+            "Relations": [
+                "94b2f43c-a04c-4b84-aeac-a56491d24943"
+            ],
+            "Id": "a9f720d1-6a2c-47cc-bc1f-17a11e388994"
+        },
+        {
+            "Type": "cancel",
+            "X": -434,
+            "Title": "",
+            "Y": 292,
+            "Id": "2d46309e-8dc3-4bba-84b6-ee7edff53a8a"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.getSubject().addXp(2);"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 303,
+            "CustomData": "",
+            "Title": "",
+            "Y": 297,
+            "Id": "fa6226b2-3b92-46fa-a0b8-2bf18c45cb82"
+        },
+        {
+            "Type": "cancel",
+            "X": 788,
+            "Title": "",
+            "Y": 286,
+            "Id": "e3ec9aa3-bce5-4e31-879e-408b84277d54"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.getSubject().addXp(2);"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -285,
+            "CustomData": "",
+            "Title": "",
+            "Y": 323,
+            "Id": "18c14e23-2a20-46ae-9133-652d7c2fb620"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "aether_legacy:gravitite_ore",
+                            "Value": 0.0d,
+                            "Id": "lastMinedBlock",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -1048,
+            "Title": "gravitite",
+            "Y": 119,
+            "Relations": [
+                "c9e90d44-9857-4e9d-944d-f5193c4442dc"
+            ],
+            "Id": "502f7554-42dd-494e-9bb4-8db2c3b43c24"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "dropItemCutclean.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "{item:\"aether_legacy:zanite_gemstone\"}",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "aether_legacy:zanite_gemstone",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -637,
+            "CustomData": "",
+            "Title": "",
+            "Y": 305,
+            "Id": "94b2f43c-a04c-4b84-aeac-a56491d24943"
+        }
+    ]
+}

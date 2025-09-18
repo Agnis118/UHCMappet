@@ -1,0 +1,65 @@
+[2025_08_13 22:19:47] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:19:50] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:19:50] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:19:51] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:19:51] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:19:54] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:20:18] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:20:19] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 115
+[2025_08_13 22:20:21] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 107
+[2025_08_13 22:23:23] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:24:47] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:25:43] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:27:57] [ERROR] ReferenceError: "button" is not defined in teamChoose.js at line number 31
+[2025_08_13 22:27:58] [ERROR] ReferenceError: "button" is not defined in teamChoose.js at line number 31
+[2025_08_13 22:27:58] [ERROR] ReferenceError: "button" is not defined in teamChoose.js at line number 31
+[2025_08_13 22:27:59] [ERROR] ReferenceError: "button" is not defined in teamChoose.js at line number 31
+[2025_08_13 22:27:59] [ERROR] ReferenceError: "button" is not defined in teamChoose.js at line number 31
+[2025_08_13 22:27:59] [ERROR] ReferenceError: "button" is not defined in teamChoose.js at line number 31
+[2025_08_13 22:27:59] [ERROR] ReferenceError: "button" is not defined in teamChoose.js at line number 31
+[2025_08_13 22:28:15] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 94
+[2025_08_13 22:28:15] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 94
+[2025_08_13 22:28:18] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 94
+[2025_08_13 22:28:23] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 94
+[2025_08_13 22:28:24] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 94
+[2025_08_13 22:28:24] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 94
+[2025_08_13 22:28:37] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 94
+[2025_08_13 22:32:14] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:15] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:15] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:15] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:15] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:47] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:48] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:48] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:48] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:48] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:49] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:32:58] [ERROR] TypeError: c.getServer().getString is not a function in teamChoose.js at line number 30
+[2025_08_13 22:33:57] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 95
+[2025_08_13 22:34:01] [ERROR] TypeError: Can not invoke method [jdk.internal.dynalink.beans.SimpleDynamicMethod String mchorse.mappet.api.scripts.code.mappet.MappetStates.getString(String)] with the passed arguments; they do not match any of its method signatures. in teamChoose.js at line number 150
+[2025_08_13 22:34:02] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 95
+[2025_08_13 22:34:07] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 95
+[2025_08_13 22:34:57] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 99
+[2025_08_13 22:35:23] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 99
+[2025_08_13 22:35:25] [ERROR] TypeError: Can not invoke method [jdk.internal.dynalink.beans.SimpleDynamicMethod String mchorse.mappet.api.scripts.code.mappet.MappetStates.getString(String)] with the passed arguments; they do not match any of its method signatures. in teamChoose.js at line number 155
+[2025_08_13 22:36:21] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 99
+[2025_08_13 22:38:18] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 102
+[2025_08_13 22:38:19] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 102
+[2025_08_13 22:38:19] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 102
+[2025_08_13 22:38:20] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 102
+[2025_08_13 22:38:20] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 102
+[2025_08_13 22:38:21] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 102
+[2025_08_13 22:39:02] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:02] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:03] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:03] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:23] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:24] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:24] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:24] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:24] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:25] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:25] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:30] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105
+[2025_08_13 22:39:49] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 105

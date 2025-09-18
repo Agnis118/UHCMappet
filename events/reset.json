@@ -1,0 +1,150 @@
+{
+    "Main": "ad1db91a-0b3f-468c-a298-04f85d497933",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "command",
+                        "Command": "/mp event trigger @a resetPlayer",
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -82,
+            "CustomData": "",
+            "Title": "",
+            "Y": -2,
+            "Id": "9731514c-0977-4f1c-955e-8d26ade35299"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "timer",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Type": "command",
+                        "Command": "time set 0",
+                        "Frequency": 1
+                    },
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "episode",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "loopStart",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "spawning",
+                        "Mode": 1,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Script": "setBorder.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "meetupDone",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "meetup",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "teamWin",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Script": "equilibrateTeam.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "bus",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -96,
+            "CustomData": "",
+            "Title": "",
+            "Y": -232,
+            "Relations": [
+                "9731514c-0977-4f1c-955e-8d26ade35299"
+            ],
+            "Id": "ad1db91a-0b3f-468c-a298-04f85d497933"
+        }
+    ]
+}

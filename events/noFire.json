@@ -1,0 +1,120 @@
+{
+    "Main": "6ac2b72c-1db6-46b5-847d-0564c5e529b7",
+    "Nodes": [
+        {
+            "Type": "cancel",
+            "X": 52,
+            "Title": "",
+            "Y": 212,
+            "Id": "e7ac038d-6f39-41e2-9091-19058dc98e47"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "if(c.getValue('damageType') == 'onFire' || c.getValue('damageType') == 'inFire' || c.getValue('damageType') == 'lava'){
+    c.getSubject().getStates().setNumber('toCancel', 1)
+}"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 66,
+            "CustomData": "",
+            "Title": "",
+            "Y": -104,
+            "Relations": [
+                "67f7d782-75eb-4e88-b6e5-0abafe0a2027"
+            ],
+            "Id": "c079623d-ab44-492b-9631-d6ac9cf0c7c2"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "toCancel",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 56,
+            "Title": "",
+            "Y": 46,
+            "Relations": [
+                "e7ac038d-6f39-41e2-9091-19058dc98e47",
+                "a179ef3b-0770-4d93-990e-92bc66af804b"
+            ],
+            "Id": "67f7d782-75eb-4e88-b6e5-0abafe0a2027"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "noFire",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 64,
+            "Title": "",
+            "Y": -264,
+            "Relations": [
+                "c079623d-ab44-492b-9631-d6ac9cf0c7c2"
+            ],
+            "Id": "6ac2b72c-1db6-46b5-847d-0564c5e529b7"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "toCancel",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 254,
+            "CustomData": "",
+            "Title": "",
+            "Y": 226,
+            "Id": "a179ef3b-0770-4d93-990e-92bc66af804b"
+        }
+    ]
+}

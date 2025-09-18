@@ -1,0 +1,197 @@
+{
+    "Main": "01ef95d9-c8ac-4e30-9981-1910902c919f",
+    "Nodes": [
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "minecraft:diamond_ore",
+                            "Value": 0.0d,
+                            "Id": "lastMinedBlock",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 729,
+            "Title": "",
+            "Y": 107,
+            "Relations": [
+                "61a67523-05cd-447a-b966-7fd6fe98d376"
+            ],
+            "Id": "723e4127-2ae6-4cc1-ac20-68ef7322ca82"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "minecraft:diamond_ore",
+                            "Value": 0.0d,
+                            "Id": "lastMinedBlock",
+                            "Selector": ""
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "reachDiamondLimit",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 284,
+            "Title": "diamond",
+            "Y": 98,
+            "Relations": [
+                "2d46309e-8dc3-4bba-84b6-ee7edff53a8a",
+                "2114c538-9bf5-463d-a9d8-bbdd7b4b92c5"
+            ],
+            "Id": "2ab64a55-a1c5-4b03-a857-63ffa8063a0f"
+        },
+        {
+            "Type": "cancel",
+            "X": 94,
+            "Title": "",
+            "Y": 306,
+            "Id": "2d46309e-8dc3-4bba-84b6-ee7edff53a8a"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 3,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "diamondLimit",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 289,
+            "Title": "",
+            "Y": -307,
+            "Relations": [
+                "464fd8c1-04b5-4aa2-b927-41dfdddb8e55"
+            ],
+            "Id": "01ef95d9-c8ac-4e30-9981-1910902c919f"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "diamondLimit",
+                        "Mode": 0,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "if(c.getServer().getStates().getNumber('diamondLimit') >= c.getSubject().getStates().getNumber('diamondLimit')){
+    var message = mappet.createCompound()
+    message.setString(\"text\", \"<Console> Vous venez de miner votre \" +c.getSubject().getStates().getNumber('diamondLimit') + \"eme diamant\" );
+    message.setString(\"color\", \"green\");
+    c.getSubject().sendRaw(message)
+}"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 727,
+            "CustomData": "",
+            "Title": "",
+            "Y": 311,
+            "Id": "61a67523-05cd-447a-b966-7fd6fe98d376"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.getSubject().getStates().setString('lastMinedBlock', c.getValue('block'))
+if(c.getSubject().getStates().getNumber('diamondLimit') >= c.getServer().getStates().getNumber('diamondLimit')){
+    c.getSubject().getStates().setNumber('reachDiamondLimit', 1);
+}"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 290,
+            "CustomData": "",
+            "Title": "",
+            "Y": -136,
+            "Relations": [
+                "2ab64a55-a1c5-4b03-a857-63ffa8063a0f",
+                "723e4127-2ae6-4cc1-ac20-68ef7322ca82"
+            ],
+            "Id": "464fd8c1-04b5-4aa2-b927-41dfdddb8e55"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "dropItemCutclean.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "{item:\"minecraft:gold_ingot\"}",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 478,
+            "CustomData": "",
+            "Title": "",
+            "Y": 316,
+            "Id": "2114c538-9bf5-463d-a9d8-bbdd7b4b92c5"
+        }
+    ]
+}

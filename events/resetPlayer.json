@@ -1,0 +1,375 @@
+{
+    "Main": "beb18396-8f88-45b4-ba82-1a4b3574ca06",
+    "Nodes": [
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 4,
+                            "Expression": "",
+                            "Value": 0.0d,
+                            "Id": "teamSize",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 22,
+            "Title": "",
+            "Y": -556,
+            "Relations": [
+                "c38b5f9c-0376-4a34-a5ec-833d39fff5f0",
+                "4726ea12-60c1-43f2-bc8f-a81b67dd3b53"
+            ],
+            "Id": "dc06411f-814c-4fd5-8455-d2d138d9363d",
+            "Binary": 1b
+        },
+        {
+            "Type": "command",
+            "Command": "/mp hud close ${player} scoreboard",
+            "X": 10,
+            "Title": "",
+            "Y": -1234,
+            "Relations": [
+                "5cbc0ff0-6bc7-410f-9979-4ccad7f6b356"
+            ],
+            "Id": "beb18396-8f88-45b4-ba82-1a4b3574ca06"
+        },
+        {
+            "Type": "command",
+            "Command": "/mp hud setup ${player} scoreboardFFA",
+            "X": 965,
+            "Title": "",
+            "Y": -64,
+            "Id": "5bab22a6-7756-4e56-b255-8f73e2139cd9"
+        },
+        {
+            "Type": "timer",
+            "Timer": 5,
+            "X": 60,
+            "Title": "",
+            "Y": -188,
+            "Relations": [
+                "ad1db91a-0b3f-468c-a298-04f85d497933"
+            ],
+            "Id": "a4c02d58-006e-40ec-a0d0-ea802d82512f"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "setKill.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Script": "setTimerPvp.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Script": "setMeetup.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Script": "setScoreboardTeam.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 41,
+            "CustomData": "",
+            "Title": "",
+            "Y": 196,
+            "Id": "78650268-5f19-49fb-9b0d-3342026fb1c6"
+        },
+        {
+            "Type": "comment",
+            "Message": {
+                "Color": 16777215,
+                "Text": ""
+            },
+            "X": -472,
+            "Title": "",
+            "Y": -548,
+            "Relations": [
+                "3ecd0a9d-a82d-4c7b-ac89-c988edf6a9ea"
+            ],
+            "Id": "c38b5f9c-0376-4a34-a5ec-833d39fff5f0"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "kill",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Script": "setKill.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Script": "setTimer.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Script": "resetJoueur.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Script": "setTimer.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "diamondLimit",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "reachDiamondLimit",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 64,
+            "CustomData": "",
+            "Title": "",
+            "Y": 6,
+            "Relations": [
+                "78650268-5f19-49fb-9b0d-3342026fb1c6"
+            ],
+            "Id": "ad1db91a-0b3f-468c-a298-04f85d497933"
+        },
+        {
+            "Type": "command",
+            "Command": "/mp hud setup ${player} scoreboard",
+            "X": -686,
+            "Title": "",
+            "Y": -44,
+            "Relations": [
+                "a4c02d58-006e-40ec-a0d0-ea802d82512f"
+            ],
+            "Id": "b5b917ef-9860-49bf-958c-8613893e15a6"
+        },
+        {
+            "Type": "timer",
+            "Timer": 1,
+            "X": 20,
+            "Title": "",
+            "Y": -748,
+            "Relations": [
+                "dc06411f-814c-4fd5-8455-d2d138d9363d"
+            ],
+            "Id": "0aa7b9d4-aacc-4143-b0a7-c235a218fb22"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 1,
+                            "Expression": "",
+                            "Value": 1080.0d,
+                            "Id": "resolution",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 965,
+            "Title": "",
+            "Y": -332,
+            "Relations": [
+                "5bab22a6-7756-4e56-b255-8f73e2139cd9"
+            ],
+            "Id": "306c6a47-4c7f-4f05-b5e3-a67e0616ba2c"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "function main(c)
+{
+    c.getSubject().getResolution(function(res) {
+        c.getSubject().getStates().setNumber('resolution', res.y)
+    });
+}"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 18,
+            "CustomData": "",
+            "Title": "",
+            "Y": -1050,
+            "Relations": [
+                "0aa7b9d4-aacc-4143-b0a7-c235a218fb22"
+            ],
+            "Id": "5cbc0ff0-6bc7-410f-9979-4ccad7f6b356"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 4,
+                            "Expression": "",
+                            "Value": 1080.0d,
+                            "Id": "resolution",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 504,
+            "Title": "",
+            "Y": -356,
+            "Relations": [
+                "01b757dd-c2d6-4f52-8135-adbe6d92d828"
+            ],
+            "Id": "0a357bcd-8e96-4ba9-ac11-1cdc9da488d7"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 4,
+                            "Expression": "",
+                            "Value": 1080.0d,
+                            "Id": "resolution",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -628,
+            "Title": "",
+            "Y": -310,
+            "Relations": [
+                "b5b917ef-9860-49bf-958c-8613893e15a6"
+            ],
+            "Id": "3ecd0a9d-a82d-4c7b-ac89-c988edf6a9ea"
+        },
+        {
+            "Type": "comment",
+            "Message": {
+                "Color": 16777215,
+                "Text": ""
+            },
+            "X": 418,
+            "Title": "",
+            "Y": -587,
+            "Relations": [
+                "0a357bcd-8e96-4ba9-ac11-1cdc9da488d7",
+                "306c6a47-4c7f-4f05-b5e3-a67e0616ba2c"
+            ],
+            "Id": "4726ea12-60c1-43f2-bc8f-a81b67dd3b53"
+        },
+        {
+            "Type": "command",
+            "Command": "/mp hud setup ${player} scoreboardFFA1440P",
+            "X": 553,
+            "Title": "",
+            "Y": -75,
+            "Relations": [
+                "a4c02d58-006e-40ec-a0d0-ea802d82512f"
+            ],
+            "Id": "01b757dd-c2d6-4f52-8135-adbe6d92d828"
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+[2025_08_13 21:45:56] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:47:45] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:48:00] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:54:27] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 87
+[2025_08_13 21:54:33] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 87
+[2025_08_13 21:54:42] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 87
+[2025_08_13 21:56:46] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 87
+[2025_08_13 21:57:34] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 88
+[2025_08_13 21:58:16] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 88
+[2025_08_13 21:58:57] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 88
+[2025_08_13 21:59:36] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 88
+[2025_08_13 21:59:43] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 88
+[2025_08_13 22:00:50] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 88
+[2025_08_13 22:01:02] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 88
+[2025_08_13 22:01:14] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 88
+[2025_08_13 22:01:26] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 88
+[2025_08_13 22:02:25] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:02:30] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:02:30] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:02:36] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:02:44] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:02:55] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:02:55] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:02:55] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:02:55] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:02:56] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:02:57] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 116
+[2025_08_13 22:02:57] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:03:00] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:03:15] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:03:18] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:03:19] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 108
+[2025_08_13 22:03:20] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:03:24] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 91
+[2025_08_13 22:04:53] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:05:29] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:05:37] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:05:44] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:06:17] [ERROR] teamChoose.js:140:0 Expected an operand but found }
+}
+^ in teamChoose.js at line number 140 at column number 0
+[2025_08_13 22:06:37] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:09:16] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:09:18] [ERROR] TypeError: Can not invoke method [jdk.internal.dynalink.beans.SimpleDynamicMethod void mchorse.mappet.api.scripts.code.mappet.MappetStates.setNumber(String,double)] with the passed arguments; they do not match any of its method signatures. in teamChoose.js at line number 139
+[2025_08_13 22:09:19] [ERROR] TypeError: Can not invoke method [jdk.internal.dynalink.beans.SimpleDynamicMethod void mchorse.mappet.api.scripts.code.mappet.MappetStates.setNumber(String,double)] with the passed arguments; they do not match any of its method signatures. in teamChoose.js at line number 139
+[2025_08_13 22:09:50] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:12:03] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90
+[2025_08_13 22:12:48] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 90

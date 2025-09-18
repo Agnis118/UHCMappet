@@ -1,0 +1,199 @@
+{
+    "Hide": 1b,
+    "Fov": 30.0f,
+    "Morphs": [
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Background": 989855744,
+                "Max": 91,
+                "Color": 16740689,
+                "DisplayName": "scoreboard",
+                "Label": "- Phyloria - --------------- Durée:               PvP:                  Bordure:            Joueurs:            Kills:                     Votre Equipe                        ---------------play.phyloria.fr",
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.15f,
+                0.15f,
+                0.15f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.8125f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Max": 41,
+                "Color": 16777041,
+                "DisplayName": "timer",
+                "Label": "00:00:00",
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.35f,
+                0.35f,
+                0.35f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.8125f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Max": 41,
+                "Color": 16777041,
+                "DisplayName": "timer",
+                "Label": "00:00:00",
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.35f,
+                0.35f,
+                0.35f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.8125f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Max": 53,
+                "Color": 16777041,
+                "DisplayName": "border",
+                "Label": "1000",
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.35f,
+                0.35f,
+                0.35f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.8125f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Max": 12,
+                "Color": 16777041,
+                "DisplayName": "nbplayer",
+                "Label": "99",
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.35f,
+                0.35f,
+                0.35f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.8125f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Color": 16777041,
+                "DisplayName": "episode",
+                "Label": "9",
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.0f,
+                0.0f,
+                0.0f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.8125f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Max": 41,
+                "Color": 5000,
+                "DisplayName": "equipe",
+                "Label": "Teal",
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.35f,
+                0.35f,
+                0.35f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.8125f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Max": 12,
+                "Color": 16777041,
+                "DisplayName": "nbkill",
+                "Label": "99",
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.35f,
+                0.35f,
+                0.35f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.8125f,
+                1.0f,
+                0.0f
+            ]
+        }
+    ],
+    "Global": 0b
+}

@@ -1,0 +1,41 @@
+{
+    "Main": "298cd144-16c1-4390-88f9-b382918546af",
+    "Nodes": [
+        {
+            "Type": "timer",
+            "Timer": 200,
+            "X": 56,
+            "Title": "",
+            "Y": -46,
+            "Relations": [
+                "298cd144-16c1-4390-88f9-b382918546af"
+            ],
+            "Id": "ca1a943d-284e-4a8b-ab63-5b897e53fac9"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "degatBus.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 314,
+            "CustomData": "",
+            "Title": "",
+            "Y": -170,
+            "Relations": [
+                "ca1a943d-284e-4a8b-ab63-5b897e53fac9"
+            ],
+            "Id": "298cd144-16c1-4390-88f9-b382918546af"
+        }
+    ]
+}

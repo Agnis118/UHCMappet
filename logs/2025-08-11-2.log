@@ -1,0 +1,15 @@
+[2025_08_11 11:17:40] [ERROR] TypeError: uiContext.getData().getNumber is not a function in hostInterface.js at line number 48
+[2025_08_11 11:18:17] [ERROR] TypeError: uiContext.getData().getInteger is not a function in hostInterface.js at line number 48
+[2025_08_11 11:18:19] [ERROR] TypeError: uiContext.getData().getInteger is not a function in hostInterface.js at line number 48
+[2025_08_11 11:18:34] [ERROR] TypeError: uiContext.getData().getInteger is not a function in hostInterface.js at line number 49
+[2025_08_11 11:18:37] [ERROR] TypeError: uiContext.getData().getInteger is not a function in hostInterface.js at line number 49
+[2025_08_11 11:43:44] [ERROR] ReferenceError: "button2" is not defined in hostInterface.js at line number 41
+[2025_08_11 11:43:44] [ERROR] ReferenceError: "button2" is not defined in hostInterface.js at line number 41
+[2025_08_11 11:49:55] [ERROR] TypeError: null has no such function "isPlayer" in whoKilled.js at line number 11
+[2025_08_11 11:49:55] [ERROR] TypeError: null has no such function "isPlayer" in pvp.js at line number 6
+[2025_08_11 11:50:47] [ERROR] TypeError: null has no such function "isPlayer" in whoKilled.js at line number 11
+[2025_08_11 11:50:47] [ERROR] TypeError: null has no such function "isPlayer" in pvp.js at line number 6
+[2025_08_11 12:03:20] [ERROR] TypeError: null has no such function "isPlayer" in whoKilled.js at line number 11
+[2025_08_11 12:03:20] [ERROR] TypeError: null has no such function "isPlayer" in pvp.js at line number 6
+[2025_08_11 12:03:27] [ERROR] TypeError: null has no such function "isPlayer" in whoKilled.js at line number 11
+[2025_08_11 12:03:27] [ERROR] TypeError: null has no such function "isPlayer" in pvp.js at line number 6

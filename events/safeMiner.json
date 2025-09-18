@@ -1,0 +1,124 @@
+{
+    "Main": "c7b96e80-0b61-40f6-8083-64bb4f4de54e",
+    "Nodes": [
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "safeMiner",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 40,
+            "Title": "",
+            "Y": -228,
+            "Relations": [
+                "dd4029a0-2701-465c-82fd-486d7397b405"
+            ],
+            "Id": "c7b96e80-0b61-40f6-8083-64bb4f4de54e"
+        },
+        {
+            "Type": "cancel",
+            "X": 240,
+            "Title": "",
+            "Y": 280,
+            "Id": "7c182a42-8fba-45e2-9064-d386d7f5abd2"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "under",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 42,
+            "Title": "",
+            "Y": 90,
+            "Relations": [
+                "7c182a42-8fba-45e2-9064-d386d7f5abd2",
+                "300a53be-b253-427b-a6e3-955fdaffbb75"
+            ],
+            "Id": "a6388827-e33d-419e-bb96-19c75d4967bd"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "if(c.getSubject().getPosition().y < 30){
+    if(c.getValue('damage') > 4){
+        c.getSubject().damage(4)
+    }
+}"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -138,
+            "CustomData": "",
+            "Title": "",
+            "Y": 276,
+            "Id": "300a53be-b253-427b-a6e3-955fdaffbb75"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "if(c.getSubject().getPosition().y < 30 && c.getValue('damage') > 4){
+    c.getSubject().getStates().setNumber('under', 1)
+} else {
+    c.getSubject().getStates().setNumber('under', 0)
+}"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 42,
+            "CustomData": "",
+            "Title": "",
+            "Y": -58,
+            "Relations": [
+                "a6388827-e33d-419e-bb96-19c75d4967bd"
+            ],
+            "Id": "dd4029a0-2701-465c-82fd-486d7397b405"
+        }
+    ]
+}

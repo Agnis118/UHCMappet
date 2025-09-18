@@ -1,0 +1,54 @@
+{
+    "Main": "41cf01ef-d840-4858-98b0-1a7ab5babe35",
+    "Nodes": [
+        {
+            "Type": "cancel",
+            "X": 36,
+            "Title": "",
+            "Y": 96,
+            "Id": "7424433f-d1f6-444e-af4f-dbec0da9ebea"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:shield",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "noShield",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 28,
+            "Title": "",
+            "Y": -98,
+            "Relations": [
+                "7424433f-d1f6-444e-af4f-dbec0da9ebea"
+            ],
+            "Id": "41cf01ef-d840-4858-98b0-1a7ab5babe35"
+        }
+    ]
+}

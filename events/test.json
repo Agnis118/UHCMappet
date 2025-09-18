@@ -1,0 +1,29 @@
+{
+    "Main": "bba34d75-79cf-4244-ad05-9c24cf773968",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "team",
+                        "Mode": 1,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 170,
+            "CustomData": "",
+            "Title": "",
+            "Y": -180,
+            "Id": "bba34d75-79cf-4244-ad05-9c24cf773968"
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "Main": "089cb913-7ccf-4c2c-910c-2cad1a91916c",
+    "Nodes": [
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "spawning",
+                            "Selector": ""
+                        },
+                        {
+                            "Not": 1b,
+                            "Target": 2,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "host",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 16,
+            "Title": "",
+            "Y": -182,
+            "Relations": [
+                "342583ed-4c08-453f-bfcf-97d86df252fc"
+            ],
+            "Id": "089cb913-7ccf-4c2c-910c-2cad1a91916c"
+        },
+        {
+            "Type": "cancel",
+            "X": 18,
+            "Title": "",
+            "Y": 40,
+            "Id": "342583ed-4c08-453f-bfcf-97d86df252fc"
+        }
+    ]
+}

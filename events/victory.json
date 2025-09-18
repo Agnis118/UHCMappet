@@ -1,0 +1,259 @@
+{
+    "Main": "621ba4ba-87d1-4bb5-9a47-83d39ebafdbf",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.getSubject().setDimension(0);"
+                    },
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "stop"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 12,
+            "CustomData": "",
+            "Title": "",
+            "Y": -22,
+            "Relations": [
+                "da6d2c96-3b6d-4f8e-8d61-361bdd839308",
+                "d3d24955-4d41-4cd9-922d-aabd2742dfc8"
+            ],
+            "Id": "534f974e-7b9b-431f-9405-f9f96d74fa9d"
+        },
+        {
+            "Type": "timer",
+            "Timer": 60,
+            "X": 350,
+            "Title": "",
+            "Y": -250,
+            "Relations": [
+                "4302ace4-10b9-4d8d-b60b-8b0701bce165"
+            ],
+            "Id": "58f30572-9297-465c-ae76-f6b250af4b81"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 4,
+                            "Expression": "",
+                            "Value": 0.0d,
+                            "Id": "teamSize",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 184,
+            "Title": "",
+            "Y": -400,
+            "Relations": [
+                "58f30572-9297-465c-ae76-f6b250af4b81",
+                "37a12a96-d2e7-4baf-8c3b-309ffe41dd43"
+            ],
+            "Id": "621ba4ba-87d1-4bb5-9a47-83d39ebafdbf",
+            "Binary": 1b
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "command",
+                        "Command": "/tp @a 0 200 0",
+                        "Frequency": 1
+                    },
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "stop"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 334,
+            "CustomData": "",
+            "Title": "",
+            "Y": 244,
+            "Relations": [
+                "c65d546e-a221-4659-bc6b-4744b85bf639"
+            ],
+            "Id": "d8c3c6ee-f7bb-4e1d-9b3f-5612e398503a"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "command",
+                        "Command": "/tp @a 0 200 0",
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -160,
+            "CustomData": "",
+            "Title": "",
+            "Y": 126,
+            "Id": "d3d24955-4d41-4cd9-922d-aabd2742dfc8"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "victory.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 344,
+            "CustomData": "",
+            "Title": "",
+            "Y": 392,
+            "Id": "c65d546e-a221-4659-bc6b-4744b85bf639"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "victoryTeam.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 340,
+            "CustomData": "",
+            "Title": "",
+            "Y": -114,
+            "Relations": [
+                "e6b96d21-b69f-4eab-9b6c-97f5e98a5c44"
+            ],
+            "Id": "4302ace4-10b9-4d8d-b60b-8b0701bce165"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 1,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "players",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -16,
+            "Title": "",
+            "Y": -204,
+            "Relations": [
+                "534f974e-7b9b-431f-9405-f9f96d74fa9d"
+            ],
+            "Id": "37a12a96-d2e7-4baf-8c3b-309ffe41dd43"
+        },
+        {
+            "Type": "timer",
+            "Timer": 60,
+            "X": -4,
+            "Title": "",
+            "Y": 132,
+            "Relations": [
+                "45426155-fa67-49f0-b1fb-7a8383e27c77"
+            ],
+            "Id": "da6d2c96-3b6d-4f8e-8d61-361bdd839308"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "teamWin",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 342,
+            "Title": "",
+            "Y": 66,
+            "Relations": [
+                "d8c3c6ee-f7bb-4e1d-9b3f-5612e398503a"
+            ],
+            "Id": "e6b96d21-b69f-4eab-9b6c-97f5e98a5c44"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "victory.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -18,
+            "CustomData": "",
+            "Title": "",
+            "Y": 282,
+            "Id": "45426155-fa67-49f0-b1fb-7a8383e27c77"
+        }
+    ]
+}

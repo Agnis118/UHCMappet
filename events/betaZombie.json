@@ -1,0 +1,62 @@
+{
+    "Main": "6357b2c0-9d92-479e-b227-9d086e6a51fe",
+    "Nodes": [
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "betaZombie",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 36,
+            "Title": "",
+            "Y": -110,
+            "Relations": [
+                "b0de1a47-a48a-451a-97da-b3d1e802fa1d"
+            ],
+            "Id": "6357b2c0-9d92-479e-b227-9d086e6a51fe"
+        },
+        {
+            "Type": "cancel",
+            "X": 370,
+            "Title": "",
+            "Y": -2,
+            "Id": "ecc92c78-30eb-4b9f-814c-73939f9564ca"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "dropItemBetaZombie.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "{item:\"minecraft:feather\"}",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 40,
+            "CustomData": "",
+            "Title": "",
+            "Y": 74,
+            "Id": "b0de1a47-a48a-451a-97da-b3d1e802fa1d"
+        }
+    ]
+}

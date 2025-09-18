@@ -1,0 +1,24 @@
+{
+    "Main": "12514dd0-c9bd-4790-b04e-2938e824749a",
+    "Nodes": [
+        {
+            "Type": "command",
+            "Command": "/gamemode spectator ${player}",
+            "X": -64,
+            "Title": "",
+            "Y": -98,
+            "Relations": [
+                "4fa682db-242b-4bd6-bf6b-0d32db376656"
+            ],
+            "Id": "12514dd0-c9bd-4790-b04e-2938e824749a"
+        },
+        {
+            "Type": "command",
+            "Command": "/tp ${player} 0 200 0",
+            "X": -66,
+            "Title": "",
+            "Y": 146,
+            "Id": "4fa682db-242b-4bd6-bf6b-0d32db376656"
+        }
+    ]
+}

@@ -1,0 +1,129 @@
+{
+    "Main": "29c18806-a3d2-4022-9470-af2fb73b7057",
+    "Nodes": [
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 1b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 3,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "timer",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 38,
+            "Title": "",
+            "Y": -118,
+            "Relations": [
+                "4bf3bad9-f170-410f-bc6b-17a7d5719cff"
+            ],
+            "Id": "ffbb26a2-71d3-4cc2-9b81-bf27e0b03f6c"
+        },
+        {
+            "Type": "timer",
+            "Timer": 60,
+            "X": 216,
+            "Title": "",
+            "Y": -130,
+            "Relations": [
+                "12a3b2dc-82d0-4744-8eb1-81349d3924c4"
+            ],
+            "Id": "978fbcc5-f173-4c8e-990d-4568a67e943f"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "setJoueur.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 216,
+            "CustomData": "",
+            "Title": "",
+            "Y": 46,
+            "Id": "12a3b2dc-82d0-4744-8eb1-81349d3924c4"
+        },
+        {
+            "Type": "comment",
+            "Message": {
+                "Color": 16777215,
+                "Text": ""
+            },
+            "X": 62,
+            "Title": "",
+            "Y": -310,
+            "Relations": [
+                "ffbb26a2-71d3-4cc2-9b81-bf27e0b03f6c",
+                "978fbcc5-f173-4c8e-990d-4568a67e943f"
+            ],
+            "Id": "29c18806-a3d2-4022-9470-af2fb73b7057"
+        },
+        {
+            "Type": "timer",
+            "Timer": 60,
+            "X": 38,
+            "Title": "",
+            "Y": 30,
+            "Relations": [
+                "8aa635ab-7668-4eea-8b8d-d14c3412dd81"
+            ],
+            "Id": "4bf3bad9-f170-410f-bc6b-17a7d5719cff"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "resetPlayer"
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "team",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 30,
+            "CustomData": "",
+            "Title": "",
+            "Y": 220,
+            "Id": "8aa635ab-7668-4eea-8b8d-d14c3412dd81"
+        },
+        {
+            "Type": "command",
+            "X": 496,
+            "Title": "",
+            "Y": 74,
+            "Id": "88a218a3-4dad-4d6d-b013-7b8e453cd44d"
+        }
+    ]
+}

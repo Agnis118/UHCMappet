@@ -1,0 +1,7 @@
+{
+    "Closable": 1b,
+    "OnClose": {
+        "Blocks": [
+        ]
+    }
+}

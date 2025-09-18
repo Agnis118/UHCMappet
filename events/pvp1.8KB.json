@@ -1,0 +1,48 @@
+{
+    "Main": "dd0ee117-b1f0-4eb2-8c2f-dac5e775071c",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "setKB.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 214,
+            "CustomData": "",
+            "Title": "",
+            "Y": 64,
+            "Id": "0dc1d46b-ba3f-4206-a686-d86b9a92a39c"
+        },
+        {
+            "Type": "cancel",
+            "X": 378,
+            "Title": "",
+            "Y": 36,
+            "Id": "040df408-9e64-40f9-a83b-f3620f6b130d"
+        },
+        {
+            "Type": "comment",
+            "Message": {
+                "Color": 16777215,
+                "Text": ""
+            },
+            "X": 196,
+            "Title": "",
+            "Y": -98,
+            "Relations": [
+                "0dc1d46b-ba3f-4206-a686-d86b9a92a39c"
+            ],
+            "Id": "dd0ee117-b1f0-4eb2-8c2f-dac5e775071c"
+        }
+    ]
+}

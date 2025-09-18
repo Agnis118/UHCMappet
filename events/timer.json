@@ -1,0 +1,349 @@
+{
+    "Main": "657c39bf-5699-4ada-aafe-d13bffa9b0a1",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.getServer().getStates().setNumber('border', c.getServer().getStates().getNumber('border') - 1)
+c.executeCommand('/worldborder set '+(c.getServer().getStates().getNumber('border')*2)+' 1')"
+                    },
+                    {
+                        "Type": "command",
+                        "Command": "/mp script exec @a setBorderSizeScoreBoard.js",
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -92,
+            "CustomData": "",
+            "Title": "",
+            "Y": 604,
+            "Relations": [
+                "2c10d134-7cdd-41f7-8f67-8f7ab3e33a07"
+            ],
+            "Id": "fb0ebe3b-afe3-4015-993d-ba4c2610a380"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "meetup",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 120,
+            "Title": "",
+            "Y": 292,
+            "Relations": [
+                "2d39dc71-2d0e-4728-a02c-14d502844fdd"
+            ],
+            "Id": "2513790b-6074-42fa-8f90-dc0eec242b78"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "setBus.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Script": "setMeetup.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    },
+                    {
+                        "Script": "setTimer.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 118,
+            "CustomData": "",
+            "Title": "",
+            "Y": 72,
+            "Relations": [
+                "2513790b-6074-42fa-8f90-dc0eec242b78",
+                "ec65187d-96d1-4433-9251-8762442da5bd"
+            ],
+            "Id": "fca76905-b46b-42b4-b970-f86e6061c5b5"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "meetupDone",
+                        "Mode": 1,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.send('Début du meetup, la bordure s\\'avance')"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 209,
+            "CustomData": "",
+            "Title": "",
+            "Y": 656,
+            "Id": "ab1ceb59-6f69-4af5-b7b0-36fd9e3de4de"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 4,
+                            "Expression": "",
+                            "Value": 200.0d,
+                            "Id": "border",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -302,
+            "Title": "",
+            "Y": 766,
+            "Relations": [
+                "f063589b-8035-42f5-b1a3-9d265cd754e5"
+            ],
+            "Id": "2c10d134-7cdd-41f7-8f67-8f7ab3e33a07"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "bus",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 446,
+            "Title": "",
+            "Y": 306,
+            "Relations": [
+                "1bc4751c-b866-4a6d-91c0-dc5447d3145b"
+            ],
+            "Id": "ec65187d-96d1-4433-9251-8762442da5bd"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "busDone",
+                        "Mode": 1,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.send('Le bus part, montez vite !')"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 683,
+            "CustomData": "",
+            "Title": "",
+            "Y": 659,
+            "Id": "8cec27b0-d99b-43f8-a7c9-2d4f92c8da7d"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "setBorderSizeScoreBoard.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 458,
+            "CustomData": "",
+            "Title": "",
+            "Y": 686,
+            "Id": "789bd020-e636-4a44-9a08-ca731d3cc5b3"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "start",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 118,
+            "Title": "",
+            "Y": -110,
+            "Relations": [
+                "fca76905-b46b-42b4-b970-f86e6061c5b5"
+            ],
+            "Id": "657c39bf-5699-4ada-aafe-d13bffa9b0a1"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 1b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "meetupDone",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 108,
+            "Title": "",
+            "Y": 456,
+            "Relations": [
+                "ab1ceb59-6f69-4af5-b7b0-36fd9e3de4de",
+                "fb0ebe3b-afe3-4015-993d-ba4c2610a380"
+            ],
+            "Id": "2d39dc71-2d0e-4728-a02c-14d502844fdd"
+        },
+        {
+            "Type": "timer",
+            "Timer": 20,
+            "X": -78,
+            "Title": "",
+            "Y": 878,
+            "Relations": [
+                "fb0ebe3b-afe3-4015-993d-ba4c2610a380"
+            ],
+            "Id": "f063589b-8035-42f5-b1a3-9d265cd754e5"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 1b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "busDone",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 539,
+            "Title": "",
+            "Y": 483,
+            "Relations": [
+                "8cec27b0-d99b-43f8-a7c9-2d4f92c8da7d",
+                "789bd020-e636-4a44-9a08-ca731d3cc5b3"
+            ],
+            "Id": "1bc4751c-b866-4a6d-91c0-dc5447d3145b"
+        }
+    ]
+}

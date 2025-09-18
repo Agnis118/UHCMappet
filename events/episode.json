@@ -1,0 +1,52 @@
+{
+    "Main": "371beacd-7a40-4147-a1bc-ab8f239124e0",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "episode",
+                        "Mode": 0,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Script": "setEpisode.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 26,
+            "CustomData": "",
+            "Title": "",
+            "Y": -76,
+            "Relations": [
+                "3aceaf20-64ae-4634-b183-8e0209eccbf3"
+            ],
+            "Id": "371beacd-7a40-4147-a1bc-ab8f239124e0"
+        },
+        {
+            "Type": "timer",
+            "Timer": 24000,
+            "X": 192,
+            "Title": "",
+            "Y": 104,
+            "Relations": [
+                "371beacd-7a40-4147-a1bc-ab8f239124e0"
+            ],
+            "Id": "3aceaf20-64ae-4634-b183-8e0209eccbf3"
+        }
+    ]
+}

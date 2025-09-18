@@ -1,0 +1,57 @@
+{
+    "Main": "f2babf20-2ad1-401e-aec5-090684bc5932",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "players",
+                        "Mode": 0,
+                        "Value": -1.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 62,
+            "CustomData": "",
+            "Title": "",
+            "Y": 92,
+            "Id": "f60dcb03-aeb8-4e01-8770-8518b3bb04c7"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 0.0d,
+                            "Id": "timer",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 54,
+            "Title": "",
+            "Y": -124,
+            "Relations": [
+                "f60dcb03-aeb8-4e01-8770-8518b3bb04c7"
+            ],
+            "Id": "f2babf20-2ad1-401e-aec5-090684bc5932"
+        }
+    ]
+}

@@ -1,0 +1,1297 @@
+{
+    "Main": "86f69c15-2585-422d-bea9-628da950935b",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:diamond_pickaxe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:diamond_pickaxe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    },
+                                    {
+                                        "lvl": 3s,
+                                        "id": 34s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 220,
+            "CustomData": "",
+            "Title": "",
+            "Y": 86,
+            "Id": "d89293de-aa70-400a-a9d1-ccd7b8c2b172"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:wooden_pickaxe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 926,
+            "Title": "",
+            "Y": -136,
+            "Relations": [
+                "86d159a3-ae98-48d9-819d-c092a784a857"
+            ],
+            "Id": "df61c104-27a6-4f4f-b44a-9c688beabe07"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:diamond_axe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 278,
+            "Title": "",
+            "Y": -994,
+            "Relations": [
+                "253f0a1f-8fae-4cf6-88c3-1e71af3e8ed9"
+            ],
+            "Id": "528f9818-193e-4635-ac9d-9a555be438f4"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:stone_shovel",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:stone_shovel",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 1307,
+            "CustomData": "",
+            "Title": "",
+            "Y": -756,
+            "Id": "2b6ac553-59b3-433f-a31c-7dc0db99fe36"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:stone_axe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:stone_axe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 50,
+            "CustomData": "",
+            "Title": "",
+            "Y": -678,
+            "Id": "e6be3ba3-78f5-4fb1-9827-481e4153fbbb"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:iron_pickaxe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:iron_pickaxe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    },
+                                    {
+                                        "lvl": 3s,
+                                        "id": 34s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 476,
+            "CustomData": "",
+            "Title": "",
+            "Y": 80,
+            "Id": "57c36aa7-1f00-4c45-9d8b-65582b250e5e"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:golden_shovel",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:golden_shovel",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 1304,
+            "CustomData": "",
+            "Title": "",
+            "Y": -454,
+            "Id": "183e22e6-07fd-4c9f-a2f4-6dc7db970f97"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:iron_axe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:iron_axe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 52,
+            "CustomData": "",
+            "Title": "",
+            "Y": -826,
+            "Id": "e944a394-b058-465d-a678-fced8807f8d7"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:diamond_pickaxe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 208,
+            "Title": "",
+            "Y": -136,
+            "Relations": [
+                "d89293de-aa70-400a-a9d1-ccd7b8c2b172"
+            ],
+            "Id": "a3bcffb5-413d-4f07-b1d8-b0b2bf6320eb"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:stone_pickaxe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:stone_pickaxe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    },
+                                    {
+                                        "lvl": 3s,
+                                        "id": 34s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 756,
+            "CustomData": "",
+            "Title": "",
+            "Y": 72,
+            "Id": "4b5b0915-8f02-4632-bac7-083592bd8d63"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:wooden_shovel",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:wooden_shovel",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 1310,
+            "CustomData": "",
+            "Title": "",
+            "Y": -620,
+            "Id": "5e270d4e-ce9c-45e7-b4a2-b48c0fc0a828"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:diamond_shovel",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:diamond_shovel",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 1306,
+            "CustomData": "",
+            "Title": "",
+            "Y": -1061,
+            "Id": "5499b334-50a0-4f35-9ce4-595db4d6ed8f"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:golden_pickaxe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:golden_pickaxe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    },
+                                    {
+                                        "lvl": 3s,
+                                        "id": 35s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 1190,
+            "CustomData": "",
+            "Title": "",
+            "Y": 64,
+            "Id": "7bc3dcee-38ed-4faa-8918-7bd895716c02"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:iron_axe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 278,
+            "Title": "",
+            "Y": -820,
+            "Relations": [
+                "e944a394-b058-465d-a678-fced8807f8d7"
+            ],
+            "Id": "7f2c245e-cda3-4520-a42c-bf0462b34eb0"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:golden_axe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:golden_axe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 50,
+            "CustomData": "",
+            "Title": "",
+            "Y": -382,
+            "Id": "d3396122-5694-42dc-970f-4ca316f6d3d3"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:golden_pickaxe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 1150,
+            "Title": "",
+            "Y": -128,
+            "Relations": [
+                "7bc3dcee-38ed-4faa-8918-7bd895716c02"
+            ],
+            "Id": "106ea9ac-c2d9-481f-b5c8-3c584dd25bda"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:iron_shovel",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 1124,
+            "Title": "",
+            "Y": -901,
+            "Relations": [
+                "3fb0c58d-9fe2-48ab-b70d-caa95f13b2ac"
+            ],
+            "Id": "22ec9626-fdb4-444f-bc70-ad4af0b56f62"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "hasteyBoys",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 840,
+            "Title": "",
+            "Y": -416,
+            "Relations": [
+                "a3bcffb5-413d-4f07-b1d8-b0b2bf6320eb",
+                "0dcb9efb-64f6-40b4-bbb5-762a1d506241",
+                "d832057e-a603-4348-a400-ba0e95022fec",
+                "df61c104-27a6-4f4f-b44a-9c688beabe07",
+                "106ea9ac-c2d9-481f-b5c8-3c584dd25bda",
+                "528f9818-193e-4635-ac9d-9a555be438f4",
+                "7f2c245e-cda3-4520-a42c-bf0462b34eb0",
+                "866be1a3-c23f-48ad-8129-7285f5cfc547",
+                "9642a6bd-96e1-4bf9-83a8-764ccdee5059",
+                "3748858e-af4f-46ef-8d20-8af70429be6a",
+                "679b13ae-a96f-4bc9-bb98-c77f2813edce",
+                "22ec9626-fdb4-444f-bc70-ad4af0b56f62",
+                "bca528c0-2d0f-4f7a-8e53-d6b451d2888b",
+                "3e83dca3-626b-42f5-ae7c-72bf7dadf27c",
+                "cdb50008-c2a4-4537-b789-c7df74a98620"
+            ],
+            "Id": "86f69c15-2585-422d-bea9-628da950935b"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:stone_pickaxe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 716,
+            "Title": "",
+            "Y": -132,
+            "Relations": [
+                "4b5b0915-8f02-4632-bac7-083592bd8d63"
+            ],
+            "Id": "d832057e-a603-4348-a400-ba0e95022fec"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:wooden_axe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:wooden_axe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 44,
+            "CustomData": "",
+            "Title": "",
+            "Y": -530,
+            "Id": "0ac80803-a224-4807-80c6-9bc5b56bc4e8"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:diamond_shovel",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 1129,
+            "Title": "",
+            "Y": -1066,
+            "Relations": [
+                "5499b334-50a0-4f35-9ce4-595db4d6ed8f"
+            ],
+            "Id": "679b13ae-a96f-4bc9-bb98-c77f2813edce"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:wooden_shovel",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 1124,
+            "Title": "",
+            "Y": -620,
+            "Relations": [
+                "5e270d4e-ce9c-45e7-b4a2-b48c0fc0a828"
+            ],
+            "Id": "3e83dca3-626b-42f5-ae7c-72bf7dadf27c"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:diamond_axe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:diamond_axe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 50,
+            "CustomData": "",
+            "Title": "",
+            "Y": -982,
+            "Id": "253f0a1f-8fae-4cf6-88c3-1e71af3e8ed9"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:stone_shovel",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 1128,
+            "Title": "",
+            "Y": -766,
+            "Relations": [
+                "2b6ac553-59b3-433f-a31c-7dc0db99fe36"
+            ],
+            "Id": "bca528c0-2d0f-4f7a-8e53-d6b451d2888b"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:wooden_pickaxe",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:wooden_pickaxe",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    },
+                                    {
+                                        "lvl": 3s,
+                                        "id": 34s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 998,
+            "CustomData": "",
+            "Title": "",
+            "Y": 56,
+            "Id": "86d159a3-ae98-48d9-819d-c092a784a857"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 0,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:iron_shovel",
+                            "Count": 1b,
+                            "Damage": 0s
+                        }
+                    },
+                    {
+                        "Target": {
+                            "Target": 1,
+                            "Selector": ""
+                        },
+                        "Type": "item",
+                        "Mode": 1,
+                        "IgnoreNBT": 1b,
+                        "Frequency": 1,
+                        "Stack": {
+                            "id": "minecraft:iron_shovel",
+                            "Count": 1b,
+                            "tag": {
+                                "ench": [
+                                    {
+                                        "lvl": 3s,
+                                        "id": 32s
+                                    }
+                                ]
+                            },
+                            "Damage": 0s
+                        }
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 1301,
+            "CustomData": "",
+            "Title": "",
+            "Y": -891,
+            "Id": "3fb0c58d-9fe2-48ab-b70d-caa95f13b2ac"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:golden_shovel",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 1126,
+            "Title": "",
+            "Y": -452,
+            "Relations": [
+                "183e22e6-07fd-4c9f-a2f4-6dc7db970f97"
+            ],
+            "Id": "cdb50008-c2a4-4537-b789-c7df74a98620"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:golden_axe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 270,
+            "Title": "",
+            "Y": -396,
+            "Relations": [
+                "d3396122-5694-42dc-970f-4ca316f6d3d3"
+            ],
+            "Id": "3748858e-af4f-46ef-8d20-8af70429be6a"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:wooden_axe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 276,
+            "Title": "",
+            "Y": -534,
+            "Relations": [
+                "0ac80803-a224-4807-80c6-9bc5b56bc4e8"
+            ],
+            "Id": "9642a6bd-96e1-4bf9-83a8-764ccdee5059"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:iron_pickaxe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 462,
+            "Title": "",
+            "Y": -136,
+            "Relations": [
+                "57c36aa7-1f00-4c45-9d8b-65582b250e5e"
+            ],
+            "Id": "0dcb9efb-64f6-40b4-bbb5-762a1d506241"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "item",
+                            "Or": 0b,
+                            "Check": 0,
+                            "Id": "",
+                            "Selector": "",
+                            "Stack": {
+                                "id": "minecraft:stone_axe",
+                                "Count": 1b,
+                                "Damage": 0s
+                            }
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 274,
+            "Title": "",
+            "Y": -666,
+            "Relations": [
+                "e6be3ba3-78f5-4fb1-9827-481e4153fbbb"
+            ],
+            "Id": "866be1a3-c23f-48ad-8129-7285f5cfc547"
+        }
+    ]
+}

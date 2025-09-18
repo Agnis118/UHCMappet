@@ -1,0 +1,418 @@
+{
+    "Main": "b6898cc5-e301-477a-9cba-75d025bfca3f",
+    "Nodes": [
+        {
+            "Type": "comment",
+            "Message": {
+                "Color": 16777215,
+                "Text": ""
+            },
+            "X": -114,
+            "Title": "Commandes",
+            "Y": 120,
+            "Relations": [
+                "51ef477f-937a-45af-be57-918f2c733c42",
+                "a89a2502-343e-431b-bd21-2998d4aa2560",
+                "4f0e7e0d-8b5d-46f3-8115-331fd5068505",
+                "5031e440-24cf-484d-b7ea-a6908d674a7a",
+                "415f2cc8-4931-4600-8d10-f50154054959"
+            ],
+            "Id": "0289b0e6-227c-4929-8247-b2b34f64f46b"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 10,
+                            "Expression": "^!.*$",
+                            "Value": 0.0d,
+                            "Id": "lastMessage",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 78,
+            "Title": "verifie si c'est une commande",
+            "Y": -36,
+            "Relations": [
+                "0289b0e6-227c-4929-8247-b2b34f64f46b",
+                "3f9a8dec-0142-477d-aa44-3d17a8eb3d2d"
+            ],
+            "Id": "218991dc-51bd-4082-bca6-9c072724932c",
+            "Binary": 1b
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "!fh",
+                            "Value": 0.0d,
+                            "Id": "lastMessage",
+                            "Selector": ""
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "host",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -602,
+            "Title": "!fh",
+            "Y": 312,
+            "Relations": [
+                "0733a9b5-ffa1-4e00-8f3b-7aa374c2d38f"
+            ],
+            "Id": "4f0e7e0d-8b5d-46f3-8115-331fd5068505"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "!team",
+                            "Value": 0.0d,
+                            "Id": "lastMessage",
+                            "Selector": ""
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 4,
+                            "Expression": "",
+                            "Value": 0.0d,
+                            "Id": "teamSize",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 50,
+            "Title": "!team",
+            "Y": 322,
+            "Relations": [
+                "b934423d-ce5f-4fc0-9646-1d6aa61c409b"
+            ],
+            "Id": "415f2cc8-4931-4600-8d10-f50154054959"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "!stop",
+                            "Value": 0.0d,
+                            "Id": "lastMessage",
+                            "Selector": ""
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "host",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -192,
+            "Title": "!stop",
+            "Y": 324,
+            "Relations": [
+                "cca69686-92c5-49fe-84f5-ca519b97035a"
+            ],
+            "Id": "51ef477f-937a-45af-be57-918f2c733c42"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "!start",
+                            "Value": 0.0d,
+                            "Id": "lastMessage",
+                            "Selector": ""
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "host",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -410,
+            "Title": "!start",
+            "Y": 304,
+            "Relations": [
+                "d07100da-ffa6-4a24-a773-131d8e4947bb"
+            ],
+            "Id": "a89a2502-343e-431b-bd21-2998d4aa2560"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "stop"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -202,
+            "CustomData": "",
+            "Title": "UHCStop",
+            "Y": 524,
+            "Id": "cca69686-92c5-49fe-84f5-ca519b97035a"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "finalHeal"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -626,
+            "CustomData": "",
+            "Title": "finalHeal",
+            "Y": 550,
+            "Id": "0733a9b5-ffa1-4e00-8f3b-7aa374c2d38f"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 8,
+                            "Expression": "!config",
+                            "Value": 0.0d,
+                            "Id": "lastMessage",
+                            "Selector": ""
+                        },
+                        {
+                            "Not": 0b,
+                            "Target": 1,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "host",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": -832,
+            "Title": "!config",
+            "Y": 310,
+            "Relations": [
+                "c0c84b47-d81f-4c04-8a96-803591758638"
+            ],
+            "Id": "5031e440-24cf-484d-b7ea-a6908d674a7a"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "UHCStart"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -440,
+            "CustomData": "",
+            "Title": "UHCStart",
+            "Y": 532,
+            "Id": "d07100da-ffa6-4a24-a773-131d8e4947bb"
+        },
+        {
+            "Type": "cancel",
+            "X": 406,
+            "Title": "supprime chat standard",
+            "Y": -176,
+            "Id": "c9c104eb-7ded-46bb-b27f-516681f7ba2b"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "    c.getSubject().getStates().setString('lastMessage', c.getValue('message'))"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 82,
+            "CustomData": "",
+            "Title": "recup le message",
+            "Y": -166,
+            "Relations": [
+                "218991dc-51bd-4082-bca6-9c072724932c"
+            ],
+            "Id": "b28a4ad6-c36d-4469-bffe-ced2638891e6"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "hostInterface.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -842,
+            "CustomData": "",
+            "Title": "config panel",
+            "Y": 554,
+            "Id": "c0c84b47-d81f-4c04-8a96-803591758638"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "sendMessage.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 264,
+            "CustomData": "",
+            "Title": "chat",
+            "Y": 138,
+            "Id": "3f9a8dec-0142-477d-aa44-3d17a8eb3d2d"
+        },
+        {
+            "Type": "comment",
+            "Message": {
+                "Color": 16777215,
+                "Text": ""
+            },
+            "X": 94,
+            "Title": "",
+            "Y": -338,
+            "Relations": [
+                "c9c104eb-7ded-46bb-b27f-516681f7ba2b",
+                "b28a4ad6-c36d-4469-bffe-ced2638891e6"
+            ],
+            "Id": "b6898cc5-e301-477a-9cba-75d025bfca3f"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "teamChoose.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 44,
+            "CustomData": "",
+            "Title": "team panel",
+            "Y": 520,
+            "Id": "b934423d-ce5f-4fc0-9646-1d6aa61c409b"
+        }
+    ]
+}

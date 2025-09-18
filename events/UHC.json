@@ -1,0 +1,266 @@
+{
+    "Main": "9e5c551f-4f08-40ad-ae24-0cb4356d2fdb",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "reset"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 228,
+            "CustomData": "",
+            "Title": "",
+            "Y": -32,
+            "Relations": [
+                "0a561069-c39b-4fa2-b5e7-0e2d83fd7de4"
+            ],
+            "Id": "9e5c551f-4f08-40ad-ae24-0cb4356d2fdb"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "timer"
+                    },
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "episode"
+                    },
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "var players = c.getServer().getAllPlayers();
+
+for (var i in players)
+{
+    players[i].executeScript(\"startInventory.js\");
+}"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 448,
+            "CustomData": "",
+            "Title": "",
+            "Y": 808,
+            "Id": "2b480b41-283e-4a49-9ca8-3f231a919124"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "loopStart",
+                        "Mode": 0,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "c.send('La partie commence dans: '+ (10 - c.getServer().getStates().getNumber('loopStart')) +' secondes')"
+                    },
+                    {
+                        "Target": 0,
+                        "Type": "sound",
+                        "Frequency": 1,
+                        "Sound": "minecraft:block.end_portal_frame.fill"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 382,
+            "CustomData": "",
+            "Title": "",
+            "Y": 396,
+            "Relations": [
+                "0a561069-c39b-4fa2-b5e7-0e2d83fd7de4"
+            ],
+            "Id": "c3bf8155-3fdd-464f-a66d-a8ddddfc74e5"
+        },
+        {
+            "Type": "timer",
+            "Timer": 200,
+            "X": 18,
+            "Title": "",
+            "Y": 808,
+            "Relations": [
+                "f1b57f58-8cc5-4a05-9775-1f5654d01855"
+            ],
+            "Id": "10ed6e27-a786-433d-bb49-87faa56a0fca"
+        },
+        {
+            "Type": "timer",
+            "Timer": 20,
+            "X": 408,
+            "Title": "",
+            "Y": 216,
+            "Relations": [
+                "c3bf8155-3fdd-464f-a66d-a8ddddfc74e5"
+            ],
+            "Id": "ceb35fbf-555e-43c2-a425-1dfdac21463c"
+        },
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 3,
+                            "Expression": "",
+                            "Value": 10.0d,
+                            "Id": "loopStart",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 228,
+            "Title": "",
+            "Y": 224,
+            "Relations": [
+                "fff9fcc7-5d11-46fc-8bc4-e201071aa385",
+                "ceb35fbf-555e-43c2-a425-1dfdac21463c"
+            ],
+            "Id": "0a561069-c39b-4fa2-b5e7-0e2d83fd7de4",
+            "Binary": 1b
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "command",
+                        "Command": "/tellraw @a {\"text\":\"Bienvenue sur l'UHC\"}",
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": -190,
+            "CustomData": "",
+            "Title": "",
+            "Y": -164,
+            "Id": "5a0ea8b3-cc11-43ee-8d07-ddd9249e9c1b"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "tpAleatoire.js",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 228,
+            "CustomData": "",
+            "Title": "",
+            "Y": 804,
+            "Relations": [
+                "2b480b41-283e-4a49-9ca8-3f231a919124"
+            ],
+            "Id": "54cd6cc6-054c-4d6a-b1af-8c54fbeb7664"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "spawning",
+                        "Mode": 1,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    },
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "start",
+                        "Mode": 1,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 214,
+            "CustomData": "",
+            "Title": "",
+            "Y": 622,
+            "Relations": [
+                "10ed6e27-a786-433d-bb49-87faa56a0fca",
+                "54cd6cc6-054c-4d6a-b1af-8c54fbeb7664"
+            ],
+            "Id": "fff9fcc7-5d11-46fc-8bc4-e201071aa385"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "spawning",
+                        "Mode": 1,
+                        "Value": 0.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 224,
+            "CustomData": "",
+            "Title": "",
+            "Y": 1016,
+            "Id": "f1b57f58-8cc5-4a05-9775-1f5654d01855"
+        }
+    ]
+}

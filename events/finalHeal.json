@@ -1,0 +1,36 @@
+{
+    "Main": "80028bf2-b348-4e5a-8b5a-10e489526ffb",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Script": "",
+                        "Function": "",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 1b,
+                        "Code": "var players = c.getServer().getAllPlayers();
+var message = mappet.createCompound();
+message.setString(\"text\", \"<Console> Final Heal pour tout le monde :D !\");
+message.setString(\"color\", \"green\");
+
+for (var i in players)
+{
+    players[i].sendRaw(message);
+    players[i].setHp(players[i].getMaxHp());
+}"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 6,
+            "CustomData": "",
+            "Title": "",
+            "Y": -62,
+            "Id": "80028bf2-b348-4e5a-8b5a-10e489526ffb"
+        }
+    ]
+}

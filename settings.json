@@ -1,0 +1,397 @@
+{
+    "Triggers": {
+        "player_item_toss": {
+            "Blocks": [
+            ]
+        },
+        "entity_death": {
+            "Blocks": [
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "betaZombie"
+                }
+            ]
+        },
+        "player_keyboard": {
+            "Blocks": [
+            ]
+        },
+        "player_render_hud": {
+            "Blocks": [
+            ]
+        },
+        "player_journal": {
+            "Blocks": [
+            ]
+        },
+        "player_eat": {
+            "Blocks": [
+            ]
+        },
+        "player_mouse": {
+            "Blocks": [
+            ]
+        },
+        "living_fall": {
+            "Blocks": [
+            ]
+        },
+        "player_tick": {
+            "Blocks": [
+            ]
+        },
+        "player_dimension_change": {
+            "Blocks": [
+            ]
+        },
+        "server_tick": {
+            "Blocks": [
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 20,
+                    "Event": "timer"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 20,
+                    "Event": "timerAugmente"
+                }
+            ]
+        },
+        "player_camera": {
+            "Blocks": [
+            ]
+        },
+        "entity_damaged": {
+            "Blocks": [
+            ]
+        },
+        "player_lmb": {
+            "Blocks": [
+            ]
+        },
+        "block_click": {
+            "Blocks": [
+            ]
+        },
+        "block_interact": {
+            "Blocks": [
+            ]
+        },
+        "player_open_gui": {
+            "Blocks": [
+            ]
+        },
+        "player_logout": {
+            "Blocks": [
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "decreasePlayers"
+                },
+                {
+                    "Script": "setJoueur.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_rmb": {
+            "Blocks": [
+            ]
+        },
+        "living_jump": {
+            "Blocks": [
+            ]
+        },
+        "player_chat": {
+            "Blocks": [
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "chatGestion"
+                }
+            ]
+        },
+        "player_death": {
+            "Blocks": [
+                {
+                    "Target": {
+                        "Target": 0,
+                        "Selector": ""
+                    },
+                    "Type": "state",
+                    "State": "players",
+                    "Mode": 0,
+                    "Value": -1.0d,
+                    "Frequency": 1
+                },
+                {
+                    "Script": "setJoueur.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "victory"
+                }
+            ]
+        },
+        "player_close_gui": {
+            "Blocks": [
+            ]
+        },
+        "player_open_container": {
+            "Blocks": [
+            ]
+        },
+        "player_close_container": {
+            "Blocks": [
+            ]
+        },
+        "state_changed": {
+            "Blocks": [
+            ]
+        },
+        "server_load": {
+            "Blocks": [
+                {
+                    "Script": "resetTeam.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "reset"
+                }
+            ]
+        },
+        "player_respawn": {
+            "Blocks": [
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "setSpectator"
+                }
+            ]
+        },
+        "block_place": {
+            "Blocks": [
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "cancelBuild"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "infiniteBlock"
+                }
+            ]
+        },
+        "player_drink": {
+            "Blocks": [
+            ]
+        },
+        "living_knockback": {
+            "Blocks": [
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "pvp1.8KB"
+                }
+            ]
+        },
+        "command": {
+            "Blocks": [
+            ]
+        },
+        "player_render_hand": {
+            "Blocks": [
+            ]
+        },
+        "entity_attacked": {
+            "Blocks": [
+                {
+                    "Script": "pvp.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "cancelPVP"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "safeMiner"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "noFire"
+                }
+            ]
+        },
+        "player_walking": {
+            "Blocks": [
+            ]
+        },
+        "living_equipment_change": {
+            "Blocks": [
+                {
+                    "Script": "",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 1b,
+                    "Code": "var slowness = mappet.getPotion(\"haste\");
+var subject = c.getSubject();
+
+subject.removePotion(slowness)"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "hasteyBoys"
+                }
+            ]
+        },
+        "player_login": {
+            "Blocks": [
+                {
+                    "Type": "command",
+                    "Command": "/mp hud close @p",
+                    "Frequency": 1
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "newPlayer"
+                },
+                {
+                    "Script": "setBaseMorph.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "increasePlayers"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "relogPlayer"
+                }
+            ]
+        },
+        "player_item_interact": {
+            "Blocks": [
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "noRod"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "noShield"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "noPotion"
+                }
+            ]
+        },
+        "projectile_impact": {
+            "Blocks": [
+            ]
+        },
+        "block_break": {
+            "Blocks": [
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "cancelBuild"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "cutClean"
+                },
+                {
+                    "Type": "event",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Event": "diamondLimit"
+                }
+            ]
+        },
+        "player_entity_interact": {
+            "Blocks": [
+            ]
+        },
+        "player_entity_leash": {
+            "Blocks": [
+            ]
+        },
+        "player_item_pickup": {
+            "Blocks": [
+            ]
+        }
+    },
+    "Hotkeys": {
+        "Hotkeys": [
+        ]
+    }
+}

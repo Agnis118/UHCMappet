@@ -1,0 +1,46 @@
+{
+    "Main": "11d7f9cc-5f71-4360-80e8-b8542a8e48a6",
+    "Nodes": [
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "UHC"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 2,
+            "CustomData": "",
+            "Title": "",
+            "Y": 38,
+            "Id": "4ec4f23f-0f8e-4fd5-9a98-28f0ce57e294"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Type": "event",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Event": "stop"
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 2,
+            "CustomData": "",
+            "Title": "",
+            "Y": -146,
+            "Relations": [
+                "4ec4f23f-0f8e-4fd5-9a98-28f0ce57e294"
+            ],
+            "Id": "11d7f9cc-5f71-4360-80e8-b8542a8e48a6"
+        }
+    ]
+}

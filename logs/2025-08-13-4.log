@@ -1,0 +1,48 @@
+[2025_08_13 21:07:22] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:07:22] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:07:23] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:07:23] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:07:54] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:11:02] [ERROR] tpAleatoire.js:43:1 Expected } but found eof
+}
+ ^ in tpAleatoire.js at line number 43 at column number 1
+[2025_08_13 21:16:17] [ERROR] tpAleatoire.js:42:10 Expected ; but found else
+        ) else {
+          ^ in tpAleatoire.js at line number 42 at column number 10
+[2025_08_13 21:17:08] [ERROR] tpAleatoire.js:42:10 Expected ; but found else
+        ) else {
+          ^ in tpAleatoire.js at line number 42 at column number 10
+[2025_08_13 21:20:13] [ERROR] tpAleatoire.js:60:4 Expected , but found }
+    }
+    ^ in tpAleatoire.js at line number 60 at column number 4
+[2025_08_13 21:20:19] [ERROR] tpAleatoire.js:60:4 Expected , but found }
+    }
+    ^ in tpAleatoire.js at line number 60 at column number 4
+[2025_08_13 21:20:31] [ERROR] tpAleatoire.js:60:0 Expected , but found }
+}
+^ in tpAleatoire.js at line number 60 at column number 0
+[2025_08_13 21:20:37] [ERROR] tpAleatoire.js:60:4 Expected , but found }
+    }
+    ^ in tpAleatoire.js at line number 60 at column number 4
+[2025_08_13 21:20:43] [ERROR] tpAleatoire.js:60:0 Expected , but found }
+}
+^ in tpAleatoire.js at line number 60 at column number 0
+[2025_08_13 21:20:49] [ERROR] tpAleatoire.js:59:9 Expected , but found eof
+        }
+         ^ in tpAleatoire.js at line number 59 at column number 9
+[2025_08_13 21:21:26] [ERROR] tpAleatoire.js:60:4 Expected , but found }
+    }
+    ^ in tpAleatoire.js at line number 60 at column number 4
+[2025_08_13 21:21:33] [ERROR] tpAleatoire.js:60:8 Expected , but found }
+        }
+        ^ in tpAleatoire.js at line number 60 at column number 8
+[2025_08_13 21:21:40] [ERROR] tpAleatoire.js:58:17 Expected } but found eof
+                }
+                 ^ in tpAleatoire.js at line number 58 at column number 17
+[2025_08_13 21:22:14] [ERROR] tpAleatoire.js:58:13 Expected ; but found )
+            });
+             ^ in tpAleatoire.js at line number 58 at column number 13
+[2025_08_13 21:24:58] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:25:40] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83
+[2025_08_13 21:25:42] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 108
+[2025_08_13 21:25:43] [ERROR] ReferenceError: "listPlayers" is not defined in teamChoose.js at line number 83

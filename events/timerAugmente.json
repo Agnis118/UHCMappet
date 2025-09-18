@@ -1,0 +1,57 @@
+{
+    "Main": "7118de2b-d579-4d13-9379-39f37d3287b2",
+    "Nodes": [
+        {
+            "Condition": {
+                "Condition": {
+                    "Blocks": [
+                        {
+                            "Not": 0b,
+                            "Target": 0,
+                            "Type": "state",
+                            "Or": 0b,
+                            "Comparison": 2,
+                            "Expression": "",
+                            "Value": 1.0d,
+                            "Id": "start",
+                            "Selector": ""
+                        }
+                    ]
+                },
+                "Mode": 1
+            },
+            "Type": "condition",
+            "X": 20,
+            "Title": "",
+            "Y": -78,
+            "Relations": [
+                "5f870382-1e4a-4893-9c6a-a1a454f9cc3c"
+            ],
+            "Id": "7118de2b-d579-4d13-9379-39f37d3287b2"
+        },
+        {
+            "Type": "trigger",
+            "Trigger": {
+                "Blocks": [
+                    {
+                        "Target": {
+                            "Target": 0,
+                            "Selector": ""
+                        },
+                        "Type": "state",
+                        "State": "timer",
+                        "Mode": 0,
+                        "Value": 1.0d,
+                        "Frequency": 1
+                    }
+                ]
+            },
+            "Cancel": 0b,
+            "X": 20,
+            "CustomData": "",
+            "Title": "",
+            "Y": 90,
+            "Id": "5f870382-1e4a-4893-9c6a-a1a454f9cc3c"
+        }
+    ]
+}
